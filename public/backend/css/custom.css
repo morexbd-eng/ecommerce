@@ -1,0 +1,23 @@
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    width: 100%;
+}
+
+/* default */
+.logo-full { display: block; }
+.logo-small { display: none; }
+
+/* mini sidebar */
+.mini-sidebar .logo-full { display: none; }
+.mini-sidebar .logo-small { display: block; }
+
+/* image control */
+.logo-full img {
+    max-width: 180px;
+}
+
+.logo-small img {
+    max-height: 30px;
+}

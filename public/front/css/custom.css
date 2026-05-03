@@ -1,0 +1,196 @@
+/* Menu Container */
+.dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1000;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    min-width: 250px;
+    margin-top: 0.5rem;
+}
+
+.nav-col {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-items,
+.sub-nav-items {
+    position: relative;
+}
+
+.nav-link,
+.sub-nav-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    color: #374151;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.nav-link:hover,
+.sub-nav-link:hover {
+    background-color: #fef2f2;
+    color: #dc2626;
+}
+
+.category-name {
+    flex: 1;
+}
+
+.category-count {
+    font-size: 0.75rem;
+    color: #6b7280;
+    margin-left: 0.5rem;
+}
+
+.dropdown-arrow {
+    font-size: 0.75rem;
+    margin-left: 0.5rem;
+    transition: transform 0.2s;
+}
+
+/* সাবমেনু স্টাইল - এটাই মূল ফিক্স */
+.sub-menu {
+    position: absolute;
+    left: 100%;
+    top: 0;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    min-width: 220px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: none;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    z-index: 1001;
+}
+
+/* হোভার করলে সাবমেনু দেখাবে */
+.nav-items:hover>.sub-menu {
+    display: block;
+    animation: fadeIn 0.2s ease;
+}
+
+/* নested সাবমেনুর জন্য */
+.sub-nav-items:hover>.sub-menu {
+    display: block;
+}
+
+.submenu-header {
+    padding: 0.75rem 1rem;
+    background-color: #f9fafb;
+    border-bottom: 1px solid #e5e7eb;
+    font-weight: 600;
+    color: #374151;
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    .dropdown {
+        position: static;
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .sub-menu {
+        position: static;
+        left: auto;
+        top: auto;
+        box-shadow: none;
+        border: none;
+        border-left: 2px solid #f3f4f6;
+        margin-left: 1rem;
+        padding-left: 0;
+        display: none;
+    }
+
+    /* মোবাইলে হোভার না হয়ে ক্লিক হবে */
+    .nav-items:hover>.sub-menu,
+    .sub-nav-items:hover>.sub-menu {
+        display: none;
+    }
+
+    .nav-items.active>.sub-menu,
+    .sub-nav-items.active>.sub-menu {
+        display: block;
+    }
+
+    .submenu-header {
+        background-color: transparent;
+        border-bottom: none;
+        font-weight: 600;
+        padding-left: 2rem;
+    }
+
+    .dropdown-arrow {
+        transform: rotate(0deg);
+    }
+
+    .nav-items.active>a .dropdown-arrow,
+    .sub-nav-items.active>a .dropdown-arrow {
+        transform: rotate(90deg);
+    }
+}
+
+.loadmore {
+    padding: 0.75rem 1rem;
+    text-align: center;
+    color: #dc2626;
+    cursor: pointer;
+    border-top: 1px solid #e5e7eb;
+    transition: all 0.2s;
+}
+
+.loadmore:hover {
+    background-color: #fef2f2;
+}
+
+.loadmore-text {
+    font-weight: 500;
+}
+
+.error-item,
+.loading-item {
+    padding: 1rem;
+    text-align: center;
+    color: #6b7280;
+}
+
+.error-item {
+    color: #dc2626;
+}
+
+.btn.active {
+    background-color: #dc2626;
+    color: white;
+}
+
+.relative {
+    position: relative;
+}
+
+.hidden-item {
+    display: none;
+}
+
+/* অ্যানিমেশন */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,22 @@
+INSERT INTO categories 
+(name, slug, description, image, meta_title, meta_keywords, status, created_at, updated_at) VALUES
+
+('T-Shirt', 't-shirt', 'High quality and stylish t-shirts for everyday wear.', NULL, 'Buy T-Shirts Online', 'tshirt, men tshirt, casual wear', 1, NOW(), NOW()),
+
+('Panjabi', 'panjabi', 'Traditional and modern panjabi collection for all occasions.', NULL, 'Best Panjabi Collection', 'panjabi, punjabi dress, ethnic wear', 1, NOW(), NOW()),
+
+('Pants', 'pants', 'Comfortable and trendy pants for men and women.', NULL, 'Stylish Pants Collection', 'pants, trousers, casual pants', 1, NOW(), NOW()),
+
+('Umbrella', 'umbrella', 'Durable and stylish umbrellas for all weather conditions.', NULL, 'Buy Umbrella Online', 'umbrella, rain protection, accessories', 1, NOW(), NOW()),
+
+('Electronic Devices', 'electronic-devices', 'Latest electronic devices and gadgets collection.', NULL, 'Electronic Devices Store', 'electronics, gadgets, devices', 1, NOW(), NOW()),
+
+('Shoes', 'shoes', 'Trendy and comfortable shoes for all seasons.', NULL, 'Buy Shoes Online', 'shoes, sneakers, footwear', 1, NOW(), NOW()),
+
+('Bags', 'bags', 'Stylish bags for travel, office and daily use.', NULL, 'Best Bags Collection', 'bags, backpacks, handbags', 1, NOW(), NOW()),
+
+('Watches', 'watches', 'Modern and classic watches for every style.', NULL, 'Buy Watches Online', 'watches, wrist watch, accessories', 1, NOW(), NOW()),
+
+('Sunglasses', 'sunglasses', 'Protect your eyes with stylish sunglasses.', NULL, 'Sunglasses Collection', 'sunglasses, eyewear, fashion', 1, NOW(), NOW()),
+
+('Perfume', 'perfume', 'Premium quality perfumes for long-lasting fragrance.', NULL, 'Best Perfume Collection', 'perfume, fragrance, scent', 1, NOW(), NOW());
